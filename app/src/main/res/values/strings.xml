@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoScroll</string>
+    <string name="app_slogan">Stop the Scroll, Start the Goal</string>
+    <string name="accessibility_service_description">NoScroll helps you stay focused by monitoring distracting apps during your focus sessions</string>
+</resources>

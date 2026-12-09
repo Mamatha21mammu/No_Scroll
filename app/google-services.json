@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283120157854",
+    "project_id": "noscroll-ai",
+    "storage_bucket": "noscroll-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283120157854:android:82320eb142bd80f725278f",
+        "android_client_info": {
+          "package_name": "com.mamatha.noscrollai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjI_YOMDXJuBV4TFQe47QfiFqwaZf43AM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
